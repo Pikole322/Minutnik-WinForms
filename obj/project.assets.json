@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\barte\\source\\repos\\Minutnik\\Minutnik.csproj",
+      "projectUniqueName": "C:\\Users\\barte\\Desktop\\Minutnik\\Minutnik.csproj",
       "projectName": "Minutnik",
-      "projectPath": "C:\\Users\\barte\\source\\repos\\Minutnik\\Minutnik.csproj",
+      "projectPath": "C:\\Users\\barte\\Desktop\\Minutnik\\Minutnik.csproj",
       "packagesPath": "C:\\Users\\barte\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\barte\\source\\repos\\Minutnik\\obj\\",
+      "outputPath": "C:\\Users\\barte\\Desktop\\Minutnik\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\barte\\AppData\\Roaming\\NuGet\\NuGet.Config",

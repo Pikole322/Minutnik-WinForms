@@ -67,6 +67,10 @@
             tableLayoutPanel1.Size = new Size(200, 100);
             tableLayoutPanel1.TabIndex = 0;
             // 
+            // timer1
+            // 
+            timer1.Tick += timer1_Tick;
+            // 
             // Minutnik_Page
             // 
             Minutnik_Page.Controls.Add(Minutnik);

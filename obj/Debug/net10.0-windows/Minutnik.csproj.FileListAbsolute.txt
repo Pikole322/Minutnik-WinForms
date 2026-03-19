@@ -1,0 +1,16 @@
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.Form1.resources
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.csproj.GenerateResource.cache
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.AssemblyInfoInputs.cache
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.AssemblyInfo.cs
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.csproj.CoreCompileInputs.cache
+C:\Users\barte\source\repos\Minutnik\bin\Debug\net10.0-windows\Minutnik.exe
+C:\Users\barte\source\repos\Minutnik\bin\Debug\net10.0-windows\Minutnik.deps.json
+C:\Users\barte\source\repos\Minutnik\bin\Debug\net10.0-windows\Minutnik.runtimeconfig.json
+C:\Users\barte\source\repos\Minutnik\bin\Debug\net10.0-windows\Minutnik.dll
+C:\Users\barte\source\repos\Minutnik\bin\Debug\net10.0-windows\Minutnik.pdb
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.dll
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\refint\Minutnik.dll
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.pdb
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\Minutnik.genruntimeconfig.cache
+C:\Users\barte\source\repos\Minutnik\obj\Debug\net10.0-windows\ref\Minutnik.dll

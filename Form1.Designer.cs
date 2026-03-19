@@ -31,8 +31,11 @@
             components = new System.ComponentModel.Container();
             tableLayoutPanel1 = new TableLayoutPanel();
             timer1 = new System.Windows.Forms.Timer(components);
+            timer2 = new System.Windows.Forms.Timer(components);
             Minutnik_Page = new TabControl();
             Minutnik = new TabPage();
+            Sekundy1 = new Label();
+            Minuty1 = new Label();
             TimeDisplay1 = new Label();
             Sekundysett1 = new TextBox();
             Minutysett1 = new TextBox();
@@ -40,11 +43,10 @@
             Stop1 = new Button();
             Start1 = new Button();
             Stoper = new TabPage();
+            TimeDisplay2 = new Label();
             Reset2 = new Button();
             Stop2 = new Button();
             Start2 = new Button();
-            Minuty1 = new Label();
-            Sekundy1 = new Label();
             Minutnik_Page.SuspendLayout();
             Minutnik.SuspendLayout();
             Stoper.SuspendLayout();
@@ -67,6 +69,11 @@
             // 
             timer1.Interval = 1000;
             timer1.Tick += timer1_Tick;
+            // 
+            // timer2
+            // 
+            timer2.Interval = 1000;
+            timer2.Tick += timer2_Tick;
             // 
             // Minutnik_Page
             // 
@@ -96,6 +103,24 @@
             Minutnik.Text = "Minutnik";
             Minutnik.UseVisualStyleBackColor = true;
             Minutnik.Click += tabPage1_Click;
+            // 
+            // Sekundy1
+            // 
+            Sekundy1.AutoSize = true;
+            Sekundy1.Location = new Point(481, 25);
+            Sekundy1.Name = "Sekundy1";
+            Sekundy1.Size = new Size(52, 15);
+            Sekundy1.TabIndex = 7;
+            Sekundy1.Text = "Sekundy";
+            // 
+            // Minuty1
+            // 
+            Minuty1.AutoSize = true;
+            Minuty1.Location = new Point(231, 25);
+            Minuty1.Name = "Minuty1";
+            Minuty1.Size = new Size(45, 15);
+            Minuty1.TabIndex = 6;
+            Minuty1.Text = "Minuty";
             // 
             // TimeDisplay1
             // 
@@ -155,6 +180,7 @@
             // 
             // Stoper
             // 
+            Stoper.Controls.Add(TimeDisplay2);
             Stoper.Controls.Add(Reset2);
             Stoper.Controls.Add(Stop2);
             Stoper.Controls.Add(Start2);
@@ -166,6 +192,16 @@
             Stoper.Text = "Stoper";
             Stoper.UseVisualStyleBackColor = true;
             // 
+            // TimeDisplay2
+            // 
+            TimeDisplay2.Font = new Font("Segoe UI", 100F);
+            TimeDisplay2.Location = new Point(100, 0);
+            TimeDisplay2.Name = "TimeDisplay2";
+            TimeDisplay2.Size = new Size(589, 268);
+            TimeDisplay2.TabIndex = 8;
+            TimeDisplay2.Text = "00:00";
+            TimeDisplay2.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // Reset2
             // 
             Reset2.Location = new Point(458, 337);
@@ -174,6 +210,7 @@
             Reset2.TabIndex = 2;
             Reset2.Text = "Reset";
             Reset2.UseVisualStyleBackColor = true;
+            Reset2.Click += Reset2_Click;
             // 
             // Stop2
             // 
@@ -183,6 +220,7 @@
             Stop2.TabIndex = 1;
             Stop2.Text = "Stop";
             Stop2.UseVisualStyleBackColor = true;
+            Stop2.Click += Stop2_Click;
             // 
             // Start2
             // 
@@ -193,24 +231,6 @@
             Start2.Text = "Start";
             Start2.UseVisualStyleBackColor = true;
             Start2.Click += Start2_Click;
-            // 
-            // Minuty1
-            // 
-            Minuty1.AutoSize = true;
-            Minuty1.Location = new Point(231, 25);
-            Minuty1.Name = "Minuty1";
-            Minuty1.Size = new Size(45, 15);
-            Minuty1.TabIndex = 6;
-            Minuty1.Text = "Minuty";
-            // 
-            // Sekundy1
-            // 
-            Sekundy1.AutoSize = true;
-            Sekundy1.Location = new Point(481, 25);
-            Sekundy1.Name = "Sekundy1";
-            Sekundy1.Size = new Size(52, 15);
-            Sekundy1.TabIndex = 7;
-            Sekundy1.Text = "Sekundy";
             // 
             // Form1
             // 
@@ -232,20 +252,22 @@
 
         private TableLayoutPanel tableLayoutPanel1;
         private System.Windows.Forms.Timer timer1;
+        private System.Windows.Forms.Timer timer2;
         private TabControl Minutnik_Page;
         private TabPage Minutnik;
         private TabPage Stoper;
         private Button Reset1;
-        private Button Stop1;
+        public Button Stop1;
         private Button Start1;
         private Button Reset2;
         private Button Stop2;
         private Button Start2;
 
-        // newly added UI fields
+
         private TextBox Minutysett1;
         private TextBox Sekundysett1;
         private Label TimeDisplay1;
+        private Label TimeDisplay2;
         private Label Sekundy1;
         private Label Minuty1;
     }

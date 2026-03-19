@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Minutnik")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea88d1d8d66acd70787ca52e0640ede53075e6ad")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6853df7ab8106d4869c16ee64ca277bdcc3f168d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Minutnik")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Minutnik")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

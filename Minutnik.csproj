@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="C:\Users\barte\Desktop\Minutnik.cs" Link="Minutnik.cs" />
+    <Compile Remove="C:\Users\barte\Desktop\Minutnik.cs" />
   </ItemGroup>
 
 </Project>
